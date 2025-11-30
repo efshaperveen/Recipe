@@ -1,0 +1,13 @@
+/* 1. base styles like normalize */
+@tailwind base;
+
+/* 2. utility classes */
+@tailwind components;
+
+/* 3. tailwind utilities */
+@tailwind utilities;
+
+/* extra global small styles (optional) */
+html, body, #root {
+  height: 100%;
+}
